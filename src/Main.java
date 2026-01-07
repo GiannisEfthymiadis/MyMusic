@@ -1,12 +1,6 @@
-
-
-
 import api.MediaOperations;
 import api.UserOperations;
 import gui.MainFrame;
-
-
-
 
 public class Main {
 
@@ -29,8 +23,6 @@ public class Main {
         System.out.println("Αριθμός των αγαπημένων τραγουδιών του Administrator:"+UserOperations.listOfUsers.get(2).getFavourites().getFavouriteSongs().size());
 
         MainFrame mf = new MainFrame();
-
-
 
 
     }
